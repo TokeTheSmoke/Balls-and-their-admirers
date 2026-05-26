@@ -5,7 +5,7 @@
       "includePath": [
         "${workspaceFolder}/**"
       ],
-      "compilerPath": "C:/Users/Bruger/AppData/Local/Microsoft/WinGet/Packages/llvm-mingw-20250826-ucrt-x86_64/bin/gcc.exe",
+      "compilerPath": "gcc",
       "cStandard": "${default}",
       "cppStandard": "${default}",
       "intelliSenseMode": "windows-gcc-x64",

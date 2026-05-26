@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Bruger/Desktop/DTU/C/Balls and their admirers",
-      "program": "c:/Users/Bruger/Desktop/DTU/C/Balls and their admirers/build/Debug/outDebug",
+      "cwd": "c:/Users/Bruger/Desktop/DTU/C/Balls-and-their-admirers",
+      "program": "c:/Users/Bruger/Desktop/DTU/C/Balls-and-their-admirers/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [

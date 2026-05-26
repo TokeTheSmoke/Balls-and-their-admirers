@@ -41,8 +41,8 @@ Ball *init_ball_random(Ball *p) {
 
   p->posx = rand() % WIDTH;
   p->posy = rand() % HEIGHT;
-  p->velx = (rand() % (2 * VEL_MAX + 1)) - VEL_MAX;
-  p->vely = (rand() % (2 * VEL_MAX + 1)) - VEL_MAX;
+  p->velx = rand() % VEL_MAX;
+  p->vely = rand() % VEL_MAX;
   p->radius = rand() % (RADIUS_MAX - RADIUS_MIN + 1) + RADIUS_MIN;
   p->color = COLORS[rand() % 21];
 
@@ -64,7 +64,7 @@ Ball *init_ball_random(Ball *p) {
 void init_balls_random() {
   // YOUR CODE HERE
   for (int i = 0; i < BALL_COUNT; i++) {
-    Ball *ball = init_ball_random(&balls[i]);
+    init_ball_random(&balls[i]);
   }
 }
 
@@ -92,7 +92,7 @@ Ball *update_vel_for_following(Ball *p) {
 
 // Update all elements
 void update_elements() {
-  for (size_t i = 0; i < _Countof balls; ++i) {
+  for (size_t i = 0; i < BALL_COUNT; ++i) {
     draw_ball(update_pos(update_vel_for_following(&balls[i])));
   }
 }
