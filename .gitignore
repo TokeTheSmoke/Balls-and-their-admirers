@@ -1,2 +1,8 @@
 raylib/
 *.exe
+.vscode/
+compile_flags.txt
+src/activity.c
+src/activity55.c
+src/raylibtrial.c
+src/trail1.c
